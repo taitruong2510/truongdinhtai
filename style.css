@@ -1,0 +1,109 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #fce4ec; /* Màu nền hồng nhạt */
+    overflow: hidden;
+}
+
+.screen {
+    width: 100%;
+    height: 100vh;
+    display: none; 
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.screen.active {
+    display: flex; 
+}
+
+/* --- Màn hình 1 --- */
+#screen1 {
+    background-color: #fff;
+}
+
+.interactive-img {
+    width: 250px; /* Kích thước ảnh thỏ */
+    height: auto;
+    cursor: pointer;
+    border-radius: 10px;
+    animation: pulse 1.5s infinite alternate; /* Hiệu ứng nhấp nháy */
+}
+
+@keyframes pulse {
+    from { transform: scale(1); }
+    to { transform: scale(1.05); }
+}
+
+/* --- Màn hình 2 --- */
+#screen2 {
+    background-color: #fce4ec;
+}
+
+#flower-bouquet {
+    width: 300px; /* Kích thước ảnh bó hoa */
+    height: auto;
+    margin-bottom: 20px;
+    transition: transform 0.5s ease;
+}
+
+.message-box {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    max-width: 80%;
+    margin: 20px;
+    transition: opacity 0.5s, transform 0.5s;
+}
+
+/* --- Màn hình 3 --- */
+#screen3 {
+    background-color: #000033; /* Nền xanh đậm/đen cho hiệu ứng không gian */
+    /* Thêm ảnh nền nếu bạn muốn một ảnh tĩnh cho toàn màn hình */
+    /* background-image: url('assets/nen_khong_gian.jpg'); */ 
+    /* background-size: cover; */
+}
+
+/* --- Màn hình 1 & 1.5 (Phong Thư) --- */
+#screen1, #screen1-5 {
+    background-color: #fff;
+}
+
+.final-message {
+    color: #ffcccc; /* Màu chữ sáng */
+    font-size: 3em;
+    z-index: 10;
+}
+
+#animation-area {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    perspective: 800px; /* Cần thiết cho hiệu ứng 3D */
+}
+
+.floating-card {
+    position: absolute;
+    width: 80px; /* Kích thước ảnh cô gái nhỏ */
+    height: 80px;
+    object-fit: cover;
+    border-radius: 50%; /* Tròn nếu ảnh là khuôn mặt */
+    animation: floatAndRotate 15s infinite linear;
+}
+
+@keyframes floatAndRotate {
+    0% { transform: translate3d(0, 0, 0) rotate(0deg); opacity: 0.5;}
+    50% { transform: translate3d(100px, 50px, 100px) rotate(180deg); opacity: 1;}
+    100% { transform: translate3d(0, 0, 0) rotate(360deg); opacity: 0.5;}
+}

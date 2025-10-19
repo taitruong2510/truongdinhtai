@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chúc mừng 20-10</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="screen1" class="screen active">
+        <h1 class="title">Tặng nè</h1>
+        <img id="bunny-image" class="interactive-img" src="chutho.png" alt="Ảnh Thỏ Ngại Ngùng">
+        <p class="instruction">Chạm vào ảnh</p>
+    </div>
+
+     <div id="screen1_5" class="screen">
+        <h1 class="title">Một món quà bất ngờ đã đến!</h1>
+        <img id="envelope-image" class="interactive-img" src="phongthu.png" alt="Phong Thư">
+        <p class="instruction">Mở phong thư để xem điều ước</p>
+    </div>
+
+
+    <div id="screen2" class="screen">
+        <h1 class="title">Chúc mừng ngày phụ nữ Việt Nam 20-10</h1>
+        <img id="flower-bouquet" src="bohoa.png" alt="Bó Hoa">
+        <div id="message-box" class="message-box visible">
+            <h2>Gửi chị ❤️</h2>
+            <p>Hôm nay là 20/10 một ngày đặc biệt... Ấn vào tiếp tục nhé.</p>
+            <button id="next-message-btn">Tiếp tục</button>
+        </div>
+
+    </div>
+
+    <div id="screen3" class="screen">
+        <h1 class="final-message">20/10 vui vẻ  🥰</h1>
+        <div id="animation-area"></div>
+    </div>
+
+    <audio id="background-music" loop autoplay src="acb.mp3"></audio><script src="script.js"></script>
+</body>
+</html>
